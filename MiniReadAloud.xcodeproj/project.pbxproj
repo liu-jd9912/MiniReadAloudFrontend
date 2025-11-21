@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D538BC1F2EC3AE86003A0457 /* ReadAloudShareExt.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D538BC152EC3AE86003A0457 /* ReadAloudShareExt.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D538BC282EC3B18D003A0457 /* TextChunker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D538BC272EC3B0CB003A0457 /* TextChunker.swift */; };
+		D538BC292EC3B18D003A0457 /* TextChunker.swift in Sources */ = {isa = PBXBuildFile; fileRef = D538BC272EC3B0CB003A0457 /* TextChunker.swift */; };
+		D538BC2B2EC53B5A003A0457 /* TTSService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D538BC2A2EC53B58003A0457 /* TTSService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D538BBF22EC3AD52003A0457 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +28,61 @@
 			remoteGlobalIDString = D538BBE02EC3AD51003A0457;
 			remoteInfo = MiniReadAloud;
 		};
+		D538BC1D2EC3AE86003A0457 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D538BBD92EC3AD51003A0457 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D538BC142EC3AE86003A0457;
+			remoteInfo = ReadAloudShareExt;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D538BC242EC3AE86003A0457 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D538BC1F2EC3AE86003A0457 /* ReadAloudShareExt.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		D538BBE12EC3AD51003A0457 /* MiniReadAloud.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MiniReadAloud.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D538BBF12EC3AD52003A0457 /* MiniReadAloudTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MiniReadAloudTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D538BBFB2EC3AD52003A0457 /* MiniReadAloudUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MiniReadAloudUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D538BC152EC3AE86003A0457 /* ReadAloudShareExt.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ReadAloudShareExt.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D538BC272EC3B0CB003A0457 /* TextChunker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextChunker.swift; sourceTree = "<group>"; };
+		D538BC2A2EC53B58003A0457 /* TTSService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TTSService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D538BC0F2EC3ADA4003A0457 /* Exceptions for "MiniReadAloud" folder in "MiniReadAloud" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D538BBE02EC3AD51003A0457 /* MiniReadAloud */;
+		};
+		D538BC232EC3AE86003A0457 /* Exceptions for "ReadAloudShareExt" folder in "ReadAloudShareExt" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D538BC142EC3AE86003A0457 /* ReadAloudShareExt */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D538BBE32EC3AD51003A0457 /* MiniReadAloud */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D538BC0F2EC3ADA4003A0457 /* Exceptions for "MiniReadAloud" folder in "MiniReadAloud" target */,
+			);
 			path = MiniReadAloud;
 			sourceTree = "<group>";
 		};
@@ -43,6 +94,14 @@
 		D538BBFE2EC3AD52003A0457 /* MiniReadAloudUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MiniReadAloudUITests;
+			sourceTree = "<group>";
+		};
+		D538BC162EC3AE86003A0457 /* ReadAloudShareExt */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D538BC232EC3AE86003A0457 /* Exceptions for "ReadAloudShareExt" folder in "ReadAloudShareExt" target */,
+			);
+			path = ReadAloudShareExt;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +128,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D538BC122EC3AE86003A0457 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		D538BBD82EC3AD51003A0457 = {
 			isa = PBXGroup;
 			children = (
+				D538BC2A2EC53B58003A0457 /* TTSService.swift */,
+				D538BC262EC3B0B4003A0457 /* Shared */,
 				D538BBE32EC3AD51003A0457 /* MiniReadAloud */,
 				D538BBF42EC3AD52003A0457 /* MiniReadAloudTests */,
 				D538BBFE2EC3AD52003A0457 /* MiniReadAloudUITests */,
+				D538BC162EC3AE86003A0457 /* ReadAloudShareExt */,
 				D538BBE22EC3AD51003A0457 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +157,17 @@
 				D538BBE12EC3AD51003A0457 /* MiniReadAloud.app */,
 				D538BBF12EC3AD52003A0457 /* MiniReadAloudTests.xctest */,
 				D538BBFB2EC3AD52003A0457 /* MiniReadAloudUITests.xctest */,
+				D538BC152EC3AE86003A0457 /* ReadAloudShareExt.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D538BC262EC3B0B4003A0457 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				D538BC272EC3B0CB003A0457 /* TextChunker.swift */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +180,12 @@
 				D538BBDD2EC3AD51003A0457 /* Sources */,
 				D538BBDE2EC3AD51003A0457 /* Frameworks */,
 				D538BBDF2EC3AD51003A0457 /* Resources */,
+				D538BC242EC3AE86003A0457 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				D538BC1E2EC3AE86003A0457 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				D538BBE32EC3AD51003A0457 /* MiniReadAloud */,
@@ -163,6 +243,28 @@
 			productReference = D538BBFB2EC3AD52003A0457 /* MiniReadAloudUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		D538BC142EC3AE86003A0457 /* ReadAloudShareExt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D538BC202EC3AE86003A0457 /* Build configuration list for PBXNativeTarget "ReadAloudShareExt" */;
+			buildPhases = (
+				D538BC112EC3AE86003A0457 /* Sources */,
+				D538BC122EC3AE86003A0457 /* Frameworks */,
+				D538BC132EC3AE86003A0457 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D538BC162EC3AE86003A0457 /* ReadAloudShareExt */,
+			);
+			name = ReadAloudShareExt;
+			packageProductDependencies = (
+			);
+			productName = ReadAloudShareExt;
+			productReference = D538BC152EC3AE86003A0457 /* ReadAloudShareExt.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +286,9 @@
 						CreatedOnToolsVersion = 16.0;
 						TestTargetID = D538BBE02EC3AD51003A0457;
 					};
+					D538BC142EC3AE86003A0457 = {
+						CreatedOnToolsVersion = 16.0;
+					};
 				};
 			};
 			buildConfigurationList = D538BBDC2EC3AD51003A0457 /* Build configuration list for PBXProject "MiniReadAloud" */;
@@ -203,6 +308,7 @@
 				D538BBE02EC3AD51003A0457 /* MiniReadAloud */,
 				D538BBF02EC3AD52003A0457 /* MiniReadAloudTests */,
 				D538BBFA2EC3AD52003A0457 /* MiniReadAloudUITests */,
+				D538BC142EC3AE86003A0457 /* ReadAloudShareExt */,
 			);
 		};
 /* End PBXProject section */
@@ -229,6 +335,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D538BC132EC3AE86003A0457 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -236,6 +349,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D538BC2B2EC53B5A003A0457 /* TTSService.swift in Sources */,
+				D538BC282EC3B18D003A0457 /* TextChunker.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -253,6 +368,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D538BC112EC3AE86003A0457 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D538BC292EC3B18D003A0457 /* TextChunker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +388,11 @@
 			isa = PBXTargetDependency;
 			target = D538BBE02EC3AD51003A0457 /* MiniReadAloud */;
 			targetProxy = D538BBFC2EC3AD52003A0457 /* PBXContainerItemProxy */;
+		};
+		D538BC1E2EC3AE86003A0457 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D538BC142EC3AE86003A0457 /* ReadAloudShareExt */;
+			targetProxy = D538BC1D2EC3AE86003A0457 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -393,12 +521,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MiniReadAloud/MiniReadAloud.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MiniReadAloud/Preview Content\"";
 				DEVELOPMENT_TEAM = L7GZ6SR6C7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MiniReadAloud/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -422,12 +552,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MiniReadAloud/MiniReadAloud.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MiniReadAloud/Preview Content\"";
 				DEVELOPMENT_TEAM = L7GZ6SR6C7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MiniReadAloud/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -518,6 +650,58 @@
 			};
 			name = Release;
 		};
+		D538BC212EC3AE86003A0457 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ReadAloudShareExt/ReadAloudShareExt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L7GZ6SR6C7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReadAloudShareExt/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ReadAloudShareExt;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liujingdi.MiniReadAloud.ReadAloudShareExt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D538BC222EC3AE86003A0457 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ReadAloudShareExt/ReadAloudShareExt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L7GZ6SR6C7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReadAloudShareExt/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ReadAloudShareExt;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liujingdi.MiniReadAloud.ReadAloudShareExt;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -553,6 +737,15 @@
 			buildConfigurations = (
 				D538BC0C2EC3AD52003A0457 /* Debug */,
 				D538BC0D2EC3AD52003A0457 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D538BC202EC3AE86003A0457 /* Build configuration list for PBXNativeTarget "ReadAloudShareExt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D538BC212EC3AE86003A0457 /* Debug */,
+				D538BC222EC3AE86003A0457 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
